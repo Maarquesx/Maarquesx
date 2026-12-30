@@ -12,12 +12,10 @@ Lê notas em XML, preenche um formulário web e não repete a gravação quando 
 
 ## O que eu construo
 
-| | |
-|---|---|
-| **Robôs de navegador** | Leem documentos, preenchem sistemas e conferem o que foi gravado |
-| **Consultores de regras** | Respondem dúvidas do dia a dia com a regra e o motivo |
-| **Painéis internos** | Reúnem fila de trabalho e indicadores |
-| **Auditorias automáticas** | Comparam bases e apontam só o que precisa de atenção |
+- **Robôs de navegador:** leem documentos, preenchem sistemas e conferem o que foi gravado.
+- **Consultores de regras:** respondem dúvidas do dia a dia com a regra e o motivo.
+- **Painéis internos:** reúnem fila de trabalho e indicadores.
+- **Auditorias automáticas:** comparam bases e apontam só o que precisa de atenção.
 
 ## Como eu trabalho
 
