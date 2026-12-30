@@ -4,6 +4,8 @@
 
 Trabalho com compras e entrada de notas fiscais e desenvolvo as automações da área. Por conhecer a operação por dentro, começo pelo problema certo: onde o trabalho trava, qual erro custa caro e o que precisa continuar com uma pessoa.
 
+**Contato:** [LinkedIn](https://www.linkedin.com/in/arthur-marques-pinheiro-a09159355)
+
 ## Projetos
 
 <table>
