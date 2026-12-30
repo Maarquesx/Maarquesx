@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
   <title id="t">Arthur Marques Pinheiro</title>
-  <desc id="d">Automação de compras e notas fiscais. Ler, simular, gravar e conferir.</desc>
+  <desc id="d">Automação de processos com Python. Ler, simular, gravar e conferir.</desc>
   <style>
     text { font-family: "Segoe UI", -apple-system, "Helvetica Neue", Arial, sans-serif; }
     .nome { font-size: 58px; font-weight: 700; fill: #ffffff; letter-spacing: -1px; }
@@ -17,7 +17,7 @@
   </style>
   <rect width="1200" height="340" rx="18" fill="#0b1736"/>
   <text x="72" y="118" class="nome">Arthur Marques Pinheiro</text>
-  <text x="74" y="164" class="frase">Automação de compras e notas fiscais</text>
+  <text x="74" y="164" class="frase">Automação de processos com Python</text>
   <line x1="84" y1="238" x2="864" y2="238" stroke="#35508f" stroke-width="3"/>
   <g fill="#0b1736" stroke="#5b8cff" stroke-width="3">
     <circle cx="84" cy="238" r="11"/><circle cx="344" cy="238" r="11"/>

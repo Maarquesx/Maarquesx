@@ -1,35 +1,49 @@
-<img src="capa.svg" alt="Arthur Marques Pinheiro. Automação de compras e notas fiscais: ler, simular, gravar e conferir." width="100%">
+<img src="capa.svg" alt="Arthur Marques Pinheiro. Automação de processos com Python: ler, simular, gravar e conferir." width="100%">
 
-Trabalho com compras e entrada de notas fiscais, e automatizo as tarefas repetitivas dessa rotina. Conheço o processo por dentro: sei onde a nota trava, o que precisa ser conferido e o que um robô não pode fazer sozinho.
+**Transformo rotina manual em processo automático, conferido e fácil de acompanhar.**
 
-## Projeto em destaque
+Trabalho com compras e entrada de notas fiscais e desenvolvo as automações da área. Por conhecer a operação por dentro, começo pelo problema certo: onde o trabalho trava, qual erro custa caro e o que precisa continuar com uma pessoa.
 
-### [Robô de entrada de notas](https://github.com/Maarquesx/robo-entrada-notas)
+## Projetos
 
-Lê notas em XML, preenche um formulário web e não repete a gravação quando o sistema falha. Simula por padrão e tem testes com navegador de verdade.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Maarquesx/robo-entrada-notas"><img src="https://raw.githubusercontent.com/Maarquesx/robo-entrada-notas/main/docs/demonstracao.gif" alt="Robô preenchendo e confirmando uma nota"></a>
+<h3><a href="https://github.com/Maarquesx/robo-entrada-notas">Robô de entrada de notas</a></h3>
+Lança notas em um sistema web e só segue depois de confirmar cada gravação.<br><br>
+<code>Python</code> <code>Playwright</code>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Maarquesx/painel-operacoes"><img src="https://raw.githubusercontent.com/Maarquesx/painel-operacoes/main/docs/painel.png" alt="Painel com fila de prioridades"></a>
+<h3><a href="https://github.com/Maarquesx/painel-operacoes">Painel de operações</a></h3>
+Mostra à equipe o que fazer primeiro e explica o motivo da prioridade.<br><br>
+<code>Flask</code> <code>SQLite</code>
+</td>
+</tr>
+</table>
 
-`Python` `Playwright` `SQLite`
+### [Auditoria de planilhas](https://github.com/Maarquesx/auditoria-planilhas)
 
-## O que eu construo
+Compara pedidos com recebimentos e entrega uma lista curta do que tratar, do maior valor para o menor, com a ação sugerida. `Python` `openpyxl`
 
-- **Robôs de navegador:** leem documentos, preenchem sistemas e conferem o que foi gravado.
-- **Consultores de regras:** respondem dúvidas do dia a dia com a regra e o motivo.
-- **Painéis internos:** reúnem fila de trabalho e indicadores.
-- **Auditorias automáticas:** comparam bases e apontam só o que precisa de atenção.
+## O que eu entrego
 
-## Como eu trabalho
+- **Processo entendido antes do código:** regra clara, exceções mapeadas e critério de sucesso definido.
+- **Automação segura:** simula antes, confirma depois e para quando há dúvida.
+- **Resultado que se acompanha:** histórico, indicadores e relatório que qualquer pessoa da área entende.
+- **Qualidade verificável:** testes automatizados e documentação para outra pessoa rodar.
 
-1. **Simular** antes de gravar.
-2. **Gravar um**, conferir, e só então seguir.
-3. **Na dúvida, consultar** antes de repetir.
+## Tecnologias
 
-## Ferramentas
+| Área | Ferramentas |
+|---|---|
+| **Automação** | Python, Node.js, Playwright |
+| **Web e dados** | Flask, SQLite, Excel, HTML, CSS, JavaScript |
+| **Desenvolvimento com IA** | Claude Code: defino o problema e as regras, dirijo a implementação e valido com testes |
 
-**Linguagens:** Python, JavaScript (Node.js), HTML e CSS<br>
-**Automação e web:** Playwright, Flask<br>
-**Dados:** SQLite<br>
-**Apoio no desenvolvimento:** Claude Code
+**Formação:** Ciência da Computação, UVV (em curso)
 
 ---
 
-<sub>Os projetos de automação publicados aqui são demonstrações escritas do zero, com dados e sistemas inventados.</sub>
+<sub>Os projetos de automação são autorais, escritos do zero para demonstração, com sistemas e dados inventados.</sub>
