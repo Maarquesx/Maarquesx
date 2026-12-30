@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
+  <title id="t">Arthur Marques Pinheiro</title>
+  <desc id="d">Automação de compras e notas fiscais. Ler, simular, gravar e conferir.</desc>
+  <style>
+    text { font-family: "Segoe UI", -apple-system, "Helvetica Neue", Arial, sans-serif; }
+    .nome { font-size: 58px; font-weight: 700; fill: #ffffff; letter-spacing: -1px; }
+    .frase { font-size: 26px; fill: #b9c8e6; }
+    .etapa { font-size: 20px; font-weight: 600; fill: #ffffff; }
+    .ponto { animation: andar 7s ease-in-out infinite; }
+    @keyframes andar {
+      0%, 8% { transform: translateX(0); }
+      28%, 36% { transform: translateX(260px); }
+      56%, 64% { transform: translateX(520px); }
+      84%, 100% { transform: translateX(780px); }
+    }
+    @media (prefers-reduced-motion: reduce) { .ponto { animation: none; transform: translateX(780px); } }
+  </style>
+  <rect width="1200" height="340" rx="18" fill="#0b1736"/>
+  <text x="72" y="118" class="nome">Arthur Marques Pinheiro</text>
+  <text x="74" y="164" class="frase">Automação de compras e notas fiscais</text>
+  <line x1="84" y1="238" x2="864" y2="238" stroke="#35508f" stroke-width="3"/>
+  <g fill="#0b1736" stroke="#5b8cff" stroke-width="3">
+    <circle cx="84" cy="238" r="11"/><circle cx="344" cy="238" r="11"/>
+    <circle cx="604" cy="238" r="11"/><circle cx="864" cy="238" r="11"/>
+  </g>
+  <circle class="ponto" cx="84" cy="238" r="6" fill="#ffffff"/>
+  <text x="73" y="284" class="etapa">Ler</text>
+  <text x="333" y="284" class="etapa">Simular</text>
+  <text x="593" y="284" class="etapa">Gravar</text>
+  <text x="853" y="284" class="etapa">Conferir</text>
+</svg>
